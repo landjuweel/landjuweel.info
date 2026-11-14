@@ -164,10 +164,7 @@
         if (!countdownEl || !ticketButton) return;
 
         var now = new Date();
-        var target = new Date(now.getFullYear(), 10, 30, 23, 59, 59, 999);
-        if (now > target) {
-            target = new Date(now.getFullYear() + 1, 10, 30, 23, 59, 59, 999);
-        }
+        var target = new Date(now.getFullYear(), 10, 30, 0, 0, 0, 0);
 
         function pad(value) {
             return String(value).padStart(2, "0");
